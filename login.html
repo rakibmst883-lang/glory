@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RONY GLORY LOGIN PAGE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/login.css">
+</head>
+<body>
+
+<!-- Animated background -->
+<div class="bg-grid"></div>
+<div class="bg-glow glow-1"></div>
+<div class="bg-glow glow-2"></div>
+<div class="bg-glow glow-3"></div>
+<div class="particles" id="particles"></div>
+
+<div class="login-wrapper">
+    <div class="login-card">
+
+        <!-- Brand -->
+        <div class="brand">
+            <div class="logo-badge">
+                <span class="crown">👑</span>
+                <div class="ring"></div>
+            </div>
+            <h1 class="brand-title">RONY GLORY</h1>
+            <p class="brand-sub">SECURE ACCESS PORTAL</p>
+            <div class="divider"></div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="tabs">
+            <button id="tab-signin" class="tab-btn active">
+                <span>Sign In</span>
+            </button>
+            <button id="tab-signup" class="tab-btn">
+                <span>Sign Up</span>
+            </button>
+            <div class="tab-slider"></div>
+        </div>
+
+        <!-- Sign In Form -->
+        <form id="signin-form" class="auth-form" autocomplete="on">
+            <div class="field">
+                <span class="field-icon">✉</span>
+                <input type="email" id="signin-email" placeholder=" " autocomplete="email" required>
+                <label for="signin-email">Email address</label>
+            </div>
+
+            <div class="field">
+                <span class="field-icon">🔒</span>
+                <input type="password" id="signin-password" placeholder=" " autocomplete="current-password" required>
+                <label for="signin-password">Password</label>
+                <button type="button" class="eye-btn" data-target="signin-password" aria-label="Toggle password">👁</button>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                <span class="btn-text">Sign In</span>
+                <span class="btn-arrow">→</span>
+                <span class="btn-spinner"></span>
+            </button>
+
+            <p class="msg" id="signin-msg"></p>
+        </form>
+
+        <!-- Sign Up Form -->
+        <form id="signup-form" class="auth-form" hidden autocomplete="on">
+            <div class="field">
+                <span class="field-icon">✉</span>
+                <input type="email" id="signup-email" placeholder=" " autocomplete="email" required>
+                <label for="signup-email">Email address</label>
+            </div>
+
+            <div class="field">
+                <span class="field-icon">🔒</span>
+                <input type="password" id="signup-password" placeholder=" " autocomplete="new-password" minlength="6" required>
+                <label for="signup-password">Password (min 6 chars)</label>
+                <button type="button" class="eye-btn" data-target="signup-password" aria-label="Toggle password">👁</button>
+            </div>
+
+            <div class="field">
+                <span class="field-icon">✓</span>
+                <input type="password" id="signup-confirm" placeholder=" " autocomplete="new-password" minlength="6" required>
+                <label for="signup-confirm">Confirm password</label>
+                <button type="button" class="eye-btn" data-target="signup-confirm" aria-label="Toggle password">👁</button>
+            </div>
+
+            <div class="strength" id="pw-strength">
+                <div class="strength-bar"><span></span></div>
+                <div class="strength-label">Password strength</div>
+            </div>
+
+            <button type="submit" class="primary-btn">
+                <span class="btn-text">Create Account</span>
+                <span class="btn-arrow">→</span>
+                <span class="btn-spinner"></span>
+            </button>
+
+            <p class="msg" id="signup-msg"></p>
+        </form>
+
+        <!-- Footer -->
+        <div class="card-footer">
+            <div class="security-badge">
+                <span class="dot"></span>
+                <span>Encrypted Local Storage</span>
+            </div>
+        </div>
+    </div>
+
+    <p class="copyright">© RONY GLORY · Multi-Terminal Suite</p>
+</div>
+
+<script src="/static/login.js"></script>
+</body>
+</html>

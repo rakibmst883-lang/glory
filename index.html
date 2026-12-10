@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi Terminal + File Manager</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🐧 Multi-Terminal</h1>
+
+    <div class="actions">
+        <button id="btn-new-tab">➕ New Terminal</button>
+        <button id="btn-files">📁 File Manager</button>
+        <button id="btn-import">📦 Import</button>
+    </div>
+</header>
+
+<div id="tabs-container" class="tabs"></div>
+
+<main>
+    <div id="console" class="console">
+        Terminal তৈরি হচ্ছে...
+    </div>
+
+    <form id="cmd-form" class="cmdbar" hidden>
+        <span class="prompt">$</span>
+        <input
+            id="cmd-input"
+            type="text"
+            autocomplete="off"
+            placeholder="Command লিখুন..."
+        >
+        <button type="submit">Run</button>
+    </form>
+
+    <div id="status" class="status">Ready</div>
+
+    <section id="file-panel" class="file-panel" hidden>
+        <div class="file-head">
+            <strong>📁 File Manager</strong>
+            <span id="path-label">/</span>
+
+            <div>
+                <button id="btn-mkdir">📁 New Folder</button>
+                <button id="btn-upload">⬆ Upload</button>
+                <input id="upload-input" type="file" multiple hidden>
+            </div>
+        </div>
+
+        <div id="file-list" class="file-list"></div>
+
+        <small>
+            নিরাপত্তার জন্য File Manager শুধু Termux Home directory-তে কাজ করে।
+        </small>
+    </section>
+</main>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
